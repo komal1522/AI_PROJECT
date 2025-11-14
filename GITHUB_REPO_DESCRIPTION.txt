@@ -1,0 +1,2 @@
+AI-powered candidate profiling platform that automates HR workflows with intelligent resume parsing, LinkedIn integration, and automated form generation. Features real-time AI chat interface, candidate dashboard, and seamless data management for recruitment teams.
+
